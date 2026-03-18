@@ -5,6 +5,11 @@
 </script>
 
 <svelte:head>
+	<title>OpenClaw Monitor</title>
+	<meta
+		name="description"
+		content="A local runtime dashboard for inspecting OpenClaw configuration, workspace state, skills, and automation."
+	/>
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
