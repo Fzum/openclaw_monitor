@@ -1,8 +1,8 @@
 import type { PageServerLoad } from './$types';
-import { getOpenClawMonitorSnapshot } from '$lib/server/monitor';
+import { getIncubatorSnapshot } from '$lib/server/idea-incubator';
 
 export const load: PageServerLoad = async () => {
 	return {
-		monitor: getOpenClawMonitorSnapshot()
+		incubator: getIncubatorSnapshot()
 	};
 };
